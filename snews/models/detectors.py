@@ -17,6 +17,7 @@ class DetectorType(Enum):
     WATER_CERENKOV = "Water Cerenkov"
     LIQUID_SCINTILLATOR = "Liquid Scintillator"
     LIQUID_ARGON = "Liquid Argon"
+    LIQUID_XENON = "Liquid Xenon"
     BUBBLE_CHAMBER = "Bubble Chamber"
     HIGH_Z = "High-Z"
     OTHER = "Other"

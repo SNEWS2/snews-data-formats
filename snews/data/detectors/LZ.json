@@ -1,0 +1,21 @@
+{
+    "id": 4,
+    "name": "LZ",
+    "name_full": "LUX-ZEPLIN",
+    "type": "Liquid Xenon",
+    "experiment": "LZ",
+    "mass_kt": 0.007,
+    "depth_meters": 1478,
+    "depth_mwe": 4300,
+    "latitude": 44.352,
+    "longitude": -103.751,
+    "facility": "Sanford Underground Research Facility (SURF)",
+    "city": "Lead",
+    "region": "South Dakota",
+    "country": "US",
+    "website": "https://lz.lbl.gov/",
+    "logo": "http://lux.lblsci.wpengine.com/wp-content/uploads/sites/6/2014/07/LZlogo_green-186x300.png",
+    "snews_member_status": true,
+    "snews_member_since": null
+  }
+  
