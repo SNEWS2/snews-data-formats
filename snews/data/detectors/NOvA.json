@@ -1,0 +1,20 @@
+{
+    "id": 5,
+    "name": "NOvA",
+    "name_full": "NuMI Off-axis electron-neutrino Appearance",
+    "type": "Liquid Scintillator",
+    "experiment": "NOvA",
+    "mass_kt": 14,
+    "depth_meters": 0,
+    "depth_mwe": 0,
+    "latitude": 48.3792,
+    "longitude": -92.8336,
+    "facility": "NOvA Far Detector Laboratory",
+    "city": "Ash River",
+    "region": "Minnesota",
+    "country": "US",
+    "website": "https://novaexperiment.fnal.gov/",
+    "logo": "https://snews2.org/wp-content/uploads/2023/08/NOvALogoStandard-300x232.png",
+    "snews_member_status": true,
+    "snews_member_since": null
+  }

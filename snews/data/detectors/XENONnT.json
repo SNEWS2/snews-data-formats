@@ -1,0 +1,20 @@
+{
+    "id": 3,
+    "name": "XENONnT",
+    "name_full": "XENONnT",
+    "type": "Liquid Xenon",
+    "experiment": "XENON",
+    "mass_kt": 0.0059,
+    "depth_meters": 1400,
+    "depth_mwe": 3600,
+    "latitude": 42.4211,
+    "longitude": 13.5164,
+    "facility": "Laboratori Nazionali del Gran Sasso (LNGS)",
+    "city": "Assergi",
+    "region": "Abruzzo",
+    "country": "IT",
+    "website": "https://xenonexperiment.org/",
+    "logo": "https://snews2.org/wp-content/uploads/2023/10/xenon-logo-215x300.png",
+    "snews_member_status": true,
+    "snews_member_since": null
+  }

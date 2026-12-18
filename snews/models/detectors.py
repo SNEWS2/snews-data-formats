@@ -17,9 +17,11 @@ class DetectorType(Enum):
     WATER_CERENKOV = "Water Cerenkov"
     LIQUID_SCINTILLATOR = "Liquid Scintillator"
     LIQUID_ARGON = "Liquid Argon"
+    LIQUID_XENON = "Liquid Xenon"
     BUBBLE_CHAMBER = "Bubble Chamber"
     HIGH_Z = "High-Z"
     OTHER = "Other"
+    TEST = "Test detector"
 
 
 # .................................................................................................
@@ -87,7 +89,8 @@ class Detector(BaseModel):
         description="State/province/region where detector is located",
     )
 
-    country: CountryAlpha2 = Field(
+    country: Optional[CountryAlpha2] = Field(
+        default=None,
         description="Country where detector is located",
     )
 
