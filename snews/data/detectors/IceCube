@@ -1,0 +1,20 @@
+{
+    "id": 2,
+    "name": "IceCube",
+    "name_full": "IceCube Neutrino Observatory",
+    "type": "Water Cerenkov",
+    "experiment": "IceCube",
+    "mass_kt": 1000000,
+    "depth_meters": 1450,
+    "depth_mwe": 1330,
+    "latitude": -89.99,
+    "longitude": -63.4531,
+    "facility": "Amundsen-Scott South Pole Station",
+    "city": null,
+    "region": null,
+    "country": "AQ",
+    "website": "https://icecube.wisc.edu/",
+    "logo": "https://snews2.org/wp-content/uploads/2024/07/IceCube_vertical_fullcolor_8906b68b0-260x300.png",
+    "snews_member_status": true,
+    "snews_member_since": "2005-07-01"
+}

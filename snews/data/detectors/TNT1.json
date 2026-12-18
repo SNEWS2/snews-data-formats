@@ -1,0 +1,20 @@
+{
+    "id": 20,
+    "name": "TNT1",
+    "name_full": "Test Neutrino Telescope 1",
+    "type": "Test detector",
+    "experiment": "TNT",
+    "mass_kt": 1,
+    "depth_meters": 0,
+    "depth_mwe": 0,
+    "latitude": -48.868,
+    "longitude": -123.385,
+    "facility": "Point Nemo Facility (PNF)",
+    "city": null,
+    "region": null,
+    "country": null,
+    "website": null,
+    "logo": null,
+    "snews_member_status": false,
+    "snews_member_since": null
+  }
